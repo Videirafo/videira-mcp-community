@@ -7,6 +7,10 @@
       "sha256": "c1c6fbedf90fe8016694ee6e23bef9de279430dc8055f734577e5ed0b1f4fa02"
     },
     {
+      "path": ".vscode/extensions.json",
+      "sha256": "1f5241c9192fd066839e795138f3feb791c9e52e8303dbb212b03fdc7cb08b76"
+    },
+    {
       "path": "CONTRIBUTING.md",
       "sha256": "180f113d59092875c7e18ed1a690b38a588b22071d8acae171fde8acd542b41c"
     },
@@ -16,7 +20,7 @@
     },
     {
       "path": "docs/PUBLIC_FILE_ALLOWLIST.md",
-      "sha256": "674aaea49ec74f3f06a911eae2c2d1a52d249cc78abe0c008dca060bd5112ad7"
+      "sha256": "1205c2d0a75c1507a32f0e774a71049f4f1ba5760b9bb0ef42459dd96b364d57"
     },
     {
       "path": "docs/THREAT_MODEL.md",
@@ -59,7 +63,5 @@
       "sha256": "177628dbc5f44a0c631662d74ffd99738276399339f27aa3ab1953efa3cf07bd"
     }
   ],
-  "historicalAllowedPaths": [
-    ".vscode/extensions.json"
-  ]
+  "historicalAllowedPaths": []
 }
